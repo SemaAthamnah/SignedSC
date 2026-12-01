@@ -1,5 +1,8 @@
 % Signed SC-K code
-
+% Author: Sema Athamnah
+% Email: athamnah@msu.edu
+% Affiliation: Department of Biomedical Engineering
+%              Michigan State University
 % Step 1- Load SSBM data
 load 'SSBM_data.mat'
 
