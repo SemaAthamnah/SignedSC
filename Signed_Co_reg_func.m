@@ -1,6 +1,9 @@
 function [NMI_V,ARI_V]=Signed_Co_reg_func(SSBM,alpha,k,epsilon,GT)
-
 % Signed SC-COR function 
+% Author: Sema Athamnah
+% Email: athamnah@msu.edu
+% Affiliation: Department of Biomedical Engineering
+%              Michigan State University
 
 [N,~,M] = size(SSBM);
 Ui = zeros(N,k,M);
