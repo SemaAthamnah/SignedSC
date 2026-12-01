@@ -1,8 +1,8 @@
 function NMI = getNMI(A,B)
-% call: 
-% 
-%         NMI = getNMI(A,B)
-%         
+% Author: Sema Athamnah
+% Email: athamnah@msu.edu
+% Affiliation: Department of Biomedical Engineering
+%              Michigan State University
 % This function computes the Normalized Mutual Information (NMI) between 
 % 2 modular partitions or community structures given in vectors A and B.
 % NMI is a measure of the similarity between the two graph partitions, and 
